@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Screenify AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Screenify AI</h2>
+
+            <ul>
+                <li>🏠 Dashboard</li>
+                <li>📄 Job Description</li>
+                <li>📂 Upload Resumes</li>
+                <li>📊 Results</li>
+                <li>⚙️ Settings</li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <h1>Welcome Back, Recruiter 👋</h1>
+            <p>Let's find the best candidate today.</p>
+
+            <!-- Statistics -->
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3>120</h3>
+                    <p>Total Resumes</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>98</h3>
+                    <p>Analyzed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>22</h3>
+                    <p>Pending</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>95%</h3>
+                    <p>Highest ATS Score</p>
+                </div>
+
+            </div>
+
+            <!-- Upload Job Description -->
+            <div class="dashboard-card">
+
+                <h2>📄 Upload Job Description</h2>
+
+                <div class="upload-box">
+                    <p>📂 Drag & Drop Job Description Here</p>
+                    <input type="file">
+                </div>
+
+                <button>Upload</button>
+
+            </div>
+
+            <!-- Upload Resumes -->
+            <div class="dashboard-card">
+
+                <h2>📂 Upload Resume(s)</h2>
+
+                <div class="upload-box">
+                    <p>📂 Drag & Drop Resume(s) Here</p>
+                    <input type="file" multiple>
+                </div>
+
+                <button>Upload</button>
+
+            </div>
+
+            <!-- Recent Candidates -->
+            <div class="dashboard-card">
+
+                <h2>📋 Recent Candidates</h2>
+
+                <table>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Status</th>
+                        <th>ATS Score</th>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul Sharma</td>
+                        <td><span class="pending">Pending</span></td>
+                        <td>--</td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya Singh</td>
+                        <td><span class="analyzed">Analyzed</span></td>
+                        <td>91%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Aman Verma</td>
+                        <td><span class="analyzed">Analyzed</span></td>
+                        <td>88%</td>
+                    </tr>
+
+                </table>
+
+                <button class="analyze-btn">
+                    🤖 Analyze with AI
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

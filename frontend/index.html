@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Screenify AI | AI Resume Screening Platform</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <div class="logo">
+            Screenify AI
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="#features">Features</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Hire Smarter with <span>Screenify AI</span>
+            </h1>
+
+            <p>
+
+                Analyze resumes using Generative AI, compare candidates
+                with job descriptions, calculate ATS scores, identify
+                skill gaps, and hire the best talent within seconds.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#upload" class="btn-primary">
+                    Analyze Resume
+                </a>
+
+                <a href="#features" class="btn-secondary">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Resume Analysis Section -->
+
+    <section class="upload-section" id="upload">
+
+        <div class="upload-card">
+
+            <h2>
+                📄 Analyze Your Resume
+            </h2>
+
+            <p>
+                Upload your PDF resume and add the job description
+                to get a personalized AI-powered ATS analysis.
+            </p>
+
+
+            <form id="resumeForm">
+
+
+                <!-- Resume Upload -->
+
+                <div class="input-group">
+
+                    <label for="resumeFile">
+                        📄 Resume PDF
+                    </label>
+
+                    <div class="file-wrapper">
+
+                        <input
+                            type="file"
+                            id="resumeFile"
+                            accept=".pdf"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Job Description -->
+
+                <div class="input-group">
+
+                    <label for="jobDescription">
+                        💼 Job Description
+                    </label>
+
+                    <textarea
+                        id="jobDescription"
+                        rows="8"
+                        placeholder="Paste the job description here..."
+                        required></textarea>
+
+                </div>
+
+
+                <!-- Analyze Button -->
+
+                <button
+                    type="submit"
+                    class="btn-primary">
+
+                    ✨ Analyze Resume
+
+                </button>
+
+
+            </form>
+
+
+            <p id="status"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features -->
+
+    <section class="features" id="features">
+
+        <h2>
+            Why Choose Screenify AI?
+        </h2>
+
+
+        <div class="feature-container">
+
+
+            <div class="card">
+
+                <div class="icon">
+                    🤖
+                </div>
+
+                <h3>
+                    AI Resume Analysis
+                </h3>
+
+                <p>
+                    Analyze resumes intelligently using
+                    Google's Gemini AI.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">
+                    📊
+                </div>
+
+                <h3>
+                    ATS Score
+                </h3>
+
+                <p>
+                    Calculate resume compatibility with
+                    modern ATS systems.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">
+                    🏆
+                </div>
+
+                <h3>
+                    Candidate Ranking
+                </h3>
+
+                <p>
+                    Rank candidates automatically using AI.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">
+                    📄
+                </div>
+
+                <h3>
+                    PDF Parsing
+                </h3>
+
+                <p>
+                    Extract resume text automatically from
+                    uploaded PDFs.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">
+                    💬
+                </div>
+
+                <h3>
+                    Interview Questions
+                </h3>
+
+                <p>
+                    Generate personalized interview questions.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">
+                    📈
+                </div>
+
+                <h3>
+                    Skill Gap Analysis
+                </h3>
+
+                <p>
+                    Identify missing skills and improvement
+                    suggestions.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>
+            Screenify AI
+        </h3>
+
+        <p>
+            Intelligent Resume Screening powered by
+            Google Gemini AI.
+        </p>
+
+        <p>
+            © 2026 Screenify AI. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>

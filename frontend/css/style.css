@@ -1,0 +1,1629 @@
+/* ================================
+   SCREENIFY AI - MAIN STYLES
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eef4ff, #f8faff);
+    color: #172033;
+    min-height: 100vh;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+nav {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid #e5eaf5;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+
+/* ================================
+   HERO / UPLOAD SECTION
+================================ */
+
+.hero {
+    width: 92%;
+    max-width: 1250px;
+    margin: 45px auto;
+    background: white;
+    border-radius: 28px;
+    box-shadow: 0 20px 60px rgba(37, 99, 235, 0.12);
+    padding: 70px;
+    min-height: 650px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 64px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+    color: #172033;
+}
+
+.hero h1 span {
+    color: #2563eb;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+
+/* ================================
+   UPLOAD AREA
+================================ */
+
+.resume-upload {
+    margin-top: 30px;
+    padding: 30px;
+    border: 2px dashed #9dbdff;
+    border-radius: 18px;
+    background: #f8fbff;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.resume-upload:hover {
+    border-color: #2563eb;
+    background: #f1f6ff;
+}
+
+.resume-upload h2 {
+    color: #172033;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.resume-upload p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+/* ================================
+   FILE INPUT
+================================ */
+
+.file-wrapper {
+    margin: 20px 0;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 14px;
+    background: white;
+    border: 1px solid #d7deeb;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.btn-primary {
+    display: inline-block;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+.btn-secondary {
+    display: inline-block;
+    border: 2px solid #2563eb;
+    border-radius: 12px;
+    padding: 14px 30px;
+    background: white;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #2563eb;
+    color: white;
+}
+
+
+/* ================================
+   STATUS MESSAGE
+================================ */
+
+#status {
+    margin-top: 18px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+
+/* ================================
+   FEATURES
+================================ */
+
+.features {
+    width: 92%;
+    max-width: 1200px;
+    margin: 70px auto;
+}
+
+.features > h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 45px;
+    color: #172033;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+    border: 1px solid #edf1f7;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(37, 99, 235, 0.12);
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    color: #1d4ed8;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: #172033;
+    color: white;
+    margin-top: 80px;
+}
+
+footer h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #cbd5e1;
+    margin-top: 8px;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 45px 30px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        width: 94%;
+        padding: 35px 20px;
+        margin-top: 25px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features > h2 {
+        font-size: 32px;
+    }
+}
+/* =========================================
+   RESULT PAGE
+========================================= */
+
+.result-container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+
+/* =========================================
+   RESULT HEADER
+========================================= */
+
+.result-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.result-header h1 {
+    font-size: 46px;
+    color: #172033;
+    margin-bottom: 12px;
+}
+
+.result-header p {
+    color: #64748b;
+    font-size: 19px;
+}
+
+
+/* =========================================
+   OUTPUT
+========================================= */
+
+#output {
+    display: grid;
+    gap: 28px;
+}
+
+
+/* =========================================
+   RESULT CARD
+========================================= */
+
+.result-card {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 34px;
+    border-radius: 22px;
+    border: 1px solid #e5eaf5;
+
+    box-shadow:
+        0 12px 35px rgba(15, 23, 42, 0.07);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.result-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 45px rgba(37, 99, 235, 0.10);
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.section-heading span {
+    font-size: 32px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: #1d4ed8;
+    font-size: 28px;
+}
+
+
+/* =========================================
+   ATS SCORE CARD
+========================================= */
+
+/* =========================================
+   ATS SCORE CIRCLE
+========================================= */
+
+.ats-card {
+    text-align: center;
+}
+
+.ats-score {
+    width: 180px;
+    height: 180px;
+
+    margin: 25px auto;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    color: white;
+
+    font-size: 52px;
+    font-weight: 800;
+
+    box-shadow:
+        0 15px 35px rgba(37, 99, 235, 0.30);
+
+    transition: transform 0.3s ease;
+}
+
+.ats-score:hover {
+    transform: scale(1.05);
+}
+
+.ats-card p {
+    font-size: 18px;
+    color: #475569;
+}
+
+/* =========================================
+   SCORE RING
+========================================= */
+
+.ats-ring {
+
+    --score: 342deg;
+
+    width: 210px;
+    height: 210px;
+
+    margin: 25px auto;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        conic-gradient(
+            #2563eb var(--score),
+            #e5e7eb var(--score)
+        );
+
+    position: relative;
+
+    box-shadow:
+        0 15px 40px rgba(37, 99, 235, 0.18);
+}
+
+
+/* Inner white circle */
+
+.ats-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 170px;
+    height: 170px;
+
+    background: white;
+
+    border-radius: 50%;
+}
+
+
+/* Score content */
+
+.ats-score-inner {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+}
+
+
+.ats-number {
+
+    font-size: 55px;
+
+    font-weight: 800;
+
+    color: #1d4ed8;
+}
+
+
+.ats-total {
+
+    font-size: 18px;
+
+    color: #64748b;
+
+    margin-left: 3px;
+}
+
+
+/* =========================================
+   SCORE STATUS
+========================================= */
+
+.score-status {
+
+    font-size: 25px;
+
+    margin-top: 10px;
+
+    margin-bottom: 8px;
+
+    font-weight: 800;
+}
+
+
+.score-status.excellent {
+    color: #16a34a;
+}
+
+
+.score-status.good {
+    color: #2563eb;
+}
+
+
+.score-status.moderate {
+    color: #d97706;
+}
+
+
+.score-status.poor {
+    color: #dc2626;
+}
+
+
+.score-description {
+
+    color: #64748b;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   ANALYSIS TEXT
+========================================= */
+
+.analysis-text {
+
+    color: #475569;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   LISTS
+========================================= */
+
+.analysis-list {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+}
+
+
+.analysis-list li {
+
+    position: relative;
+
+    padding: 14px 18px 14px 38px;
+
+    margin-bottom: 12px;
+
+    background: #f8faff;
+
+    border-radius: 12px;
+
+    color: #475569;
+
+    line-height: 1.6;
+
+    border: 1px solid #edf1f7;
+}
+
+
+.analysis-list li::before {
+
+    content: "✓";
+
+    position: absolute;
+
+    left: 14px;
+
+    top: 14px;
+
+    color: #2563eb;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   NO ANALYSIS
+========================================= */
+
+.no-analysis {
+
+    text-align: center;
+
+    padding: 60px 30px;
+}
+
+
+.no-analysis h2 {
+
+    color: #dc2626;
+
+    margin-bottom: 15px;
+}
+
+
+.no-analysis p {
+
+    color: #64748b;
+}
+
+
+/* =========================================
+   RESULT BUTTONS
+========================================= */
+
+.result-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    margin-top: 45px;
+
+    margin-bottom: 60px;
+}
+
+
+.result-buttons button {
+
+    border: none;
+
+    min-width: 200px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .result-container {
+
+        width: 94%;
+
+        margin-top: 30px;
+    }
+
+
+    .result-header h1 {
+
+        font-size: 32px;
+    }
+
+
+    .result-header p {
+
+        font-size: 16px;
+    }
+
+
+    .result-card {
+
+        padding: 25px 20px;
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 23px;
+    }
+
+
+    .section-heading span {
+
+        font-size: 27px;
+    }
+
+
+    .ats-ring {
+
+        width: 175px;
+        height: 175px;
+    }
+
+
+    .ats-ring::before {
+
+        width: 140px;
+        height: 140px;
+    }
+
+
+    .ats-number {
+
+        font-size: 45px;
+    }
+
+
+    .result-buttons {
+
+        flex-direction: column;
+    }
+
+
+    .result-buttons button {
+
+        width: 100%;
+    }
+
+}
+/* =========================================
+   BEAUTIFUL RESULT SECTIONS
+========================================= */
+
+.result-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.result-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+
+    padding: 15px 18px;
+
+    background: #f8fafc;
+
+    border-radius: 12px;
+
+    color: #334155;
+
+    line-height: 1.6;
+
+    transition: all 0.25s ease;
+}
+
+.result-item:hover {
+    transform: translateX(5px);
+    background: #f1f5f9;
+}
+
+
+/* Bullet */
+
+.result-bullet {
+    min-width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-weight: 800;
+
+    font-size: 14px;
+}
+
+
+/* Text */
+
+.result-text {
+    padding: 12px 15px;
+
+    background: #f8fafc;
+
+    border-radius: 12px;
+
+    color: #475569;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   STRENGTHS
+========================================= */
+
+.strength-card {
+    border-left: 5px solid #22c55e;
+}
+
+.strength-card h2 {
+    color: #15803d;
+}
+
+.strength-card .result-bullet {
+    background: #22c55e;
+}
+
+
+/* =========================================
+   WEAKNESSES
+========================================= */
+
+.weakness-card {
+    border-left: 5px solid #f59e0b;
+}
+
+.weakness-card h2 {
+    color: #d97706;
+}
+
+.weakness-card .result-bullet {
+    background: #f59e0b;
+}
+
+
+/* =========================================
+   MISSING SKILLS
+========================================= */
+
+.missing-card {
+    border-left: 5px solid #8b5cf6;
+}
+
+.missing-card h2 {
+    color: #7c3aed;
+}
+
+.missing-card .result-bullet {
+    background: #8b5cf6;
+}
+
+
+/* =========================================
+   SUGGESTIONS
+========================================= */
+
+.suggestion-card {
+    border-left: 5px solid #2563eb;
+}
+
+.suggestion-card h2 {
+    color: #2563eb;
+}
+
+.suggestion-card .result-bullet {
+    background: #2563eb;
+}
+
+
+/* =========================================
+   INTERVIEW QUESTIONS
+========================================= */
+
+.interview-card {
+    border-left: 5px solid #ec4899;
+}
+
+.interview-card h2 {
+    color: #db2777;
+}
+
+.interview-card .result-bullet {
+    background: #ec4899;
+}
+
+
+/* =========================================
+   SECTION HOVER
+========================================= */
+
+.result-card {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.result-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 40px rgba(15, 23, 42, 0.10);
+}
+/* =========================================
+   JOB DESCRIPTION
+========================================= */
+
+.job-description-wrapper {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.job-description-wrapper label,
+.file-wrapper label {
+    display: block;
+    font-weight: 700;
+    color: #172033;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+#jobDescription {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #d7deeb;
+    border-radius: 12px;
+    background: white;
+    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+    transition: 0.3s;
+}
+
+#jobDescription:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+#jobDescription::placeholder {
+    color: #94a3b8;
+}
+/* =========================================
+   ATS SCORE BREAKDOWN
+========================================= */
+
+.score-breakdown {
+    margin-top: 30px;
+    padding: 24px;
+    background: #f8fbff;
+    border: 1px solid #e1e8f5;
+    border-radius: 16px;
+    text-align: left;
+}
+
+.score-breakdown h3 {
+    margin-bottom: 20px;
+    font-size: 21px;
+    color: #172033;
+}
+
+.score-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 14px 16px;
+    margin-bottom: 10px;
+
+    background: white;
+    border: 1px solid #e8edf6;
+    border-radius: 10px;
+
+    transition: 0.25s ease;
+}
+
+.score-row:last-child {
+    margin-bottom: 0;
+}
+
+.score-row:hover {
+    transform: translateX(4px);
+    border-color: #9dbdff;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.08);
+}
+
+.score-row span {
+    color: #475569;
+    font-weight: 600;
+}
+
+.score-row strong {
+    color: #2563eb;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   SCORE DESCRIPTION
+========================================= */
+
+.score-description {
+    margin-top: 20px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   MOBILE SCORE BREAKDOWN
+========================================= */
+
+@media (max-width: 600px) {
+
+    .score-breakdown {
+        padding: 18px;
+    }
+
+    .score-row {
+        padding: 12px;
+    }
+
+    .score-row span {
+        font-size: 14px;
+    }
+
+    .score-row strong {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   ATS SCORE PROGRESS BARS
+========================================= */
+
+.score-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: #e8edf6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    transition: width 0.8s ease;
+}
+
+/* =========================================
+   ATS SCORE EXPLANATION
+========================================= */
+
+.score-explanation {
+    margin-top: 25px;
+    padding: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5eaf5;
+    border-radius: 16px;
+
+    text-align: left;
+}
+
+.score-explanation h3 {
+    margin-bottom: 22px;
+
+    font-size: 21px;
+    color: #172033;
+}
+
+.explanation-item {
+    padding: 14px 0;
+
+    border-bottom: 1px solid #edf1f7;
+}
+
+.explanation-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.explanation-item strong {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #2563eb;
+    font-size: 16px;
+}
+
+.explanation-item p {
+    margin: 0;
+
+    color: #64748b;
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+/* =========================================
+   LOGIN PAGE
+========================================= */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(37, 99, 235, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #eef4ff,
+            #f8faff
+        );
+}
+
+
+/* Login Card */
+
+.login-box {
+    width: 100%;
+    max-width: 450px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    padding: 45px;
+
+    border-radius: 24px;
+
+    border: 1px solid #e5eaf5;
+
+    box-shadow:
+        0 25px 60px rgba(15, 23, 42, 0.12);
+
+    text-align: center;
+}
+
+
+/* Logo */
+
+.login-box h1 {
+    font-size: 38px;
+
+    font-weight: 800;
+
+    color: #2563eb;
+
+    margin-bottom: 25px;
+}
+
+
+/* Welcome */
+
+.login-box h2 {
+    font-size: 30px;
+
+    color: #172033;
+
+    margin-bottom: 10px;
+}
+
+
+/* Description */
+
+.login-box > p {
+    color: #64748b;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* Form */
+
+.login-box form {
+    display: flex;
+
+    flex-direction: column;
+
+    text-align: left;
+
+    gap: 8px;
+}
+
+
+/* Labels */
+
+.login-box label {
+    font-size: 15px;
+
+    font-weight: 700;
+
+    color: #374151;
+
+    margin-top: 8px;
+}
+
+
+/* Inputs */
+
+.login-box input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid #d7deeb;
+
+    border-radius: 10px;
+
+    background: #f8fafc;
+
+    color: #172033;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Input Focus */
+
+.login-box input:focus {
+    border-color: #2563eb;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* Login Button */
+
+.login-box button {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #4f46e5
+        );
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+
+/* Button Hover */
+
+.login-box button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+
+/* Forgot Password */
+
+.login-box > a {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #2563eb;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+
+.login-box > a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   LOGIN RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .login-container {
+        padding: 20px;
+    }
+
+    .login-box {
+        padding: 35px 25px;
+    }
+
+    .login-box h1 {
+        font-size: 32px;
+    }
+
+    .login-box h2 {
+        font-size: 26px;
+    }
+}
+/* =========================================
+   RESUME UPLOAD / ANALYSIS SECTION
+========================================= */
+
+.upload-section {
+    width: 92%;
+    max-width: 1000px;
+    margin: 70px auto;
+}
+
+.upload-card {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 45px;
+    border-radius: 24px;
+
+    border: 1px solid #e5eaf5;
+
+    box-shadow:
+        0 20px 55px rgba(15, 23, 42, 0.10);
+
+    text-align: left;
+}
+
+
+/* Heading */
+
+.upload-card h2 {
+    text-align: center;
+
+    font-size: 34px;
+
+    color: #172033;
+
+    margin-bottom: 12px;
+}
+
+
+/* Description */
+
+.upload-card > p {
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-bottom: 35px;
+}
+
+
+/* Input groups */
+
+.input-group {
+    margin-bottom: 28px;
+}
+
+
+/* Labels */
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #172033;
+
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+
+/* File Upload */
+
+.file-wrapper {
+    padding: 22px;
+
+    border: 2px dashed #9dbdff;
+
+    border-radius: 14px;
+
+    background: #f8fbff;
+
+    transition: all 0.3s ease;
+}
+
+.file-wrapper:hover {
+    border-color: #2563eb;
+
+    background: #f1f6ff;
+}
+
+
+input[type="file"] {
+    width: 100%;
+
+    padding: 10px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #374151;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+
+/* Job Description */
+
+#jobDescription {
+    width: 100%;
+
+    min-height: 190px;
+
+    padding: 16px;
+
+    border: 1px solid #d7deeb;
+
+    border-radius: 12px;
+
+    background: #f8fafc;
+
+    color: #172033;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    resize: vertical;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+
+#jobDescription:focus {
+    border-color: #2563eb;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+#jobDescription::placeholder {
+    color: #94a3b8;
+}
+
+
+/* Analyze button */
+
+.upload-card .btn-primary {
+    display: block;
+
+    margin: 10px auto 0;
+
+    min-width: 220px;
+}
+
+
+/* Status */
+
+#status {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #2563eb;
+}
+
+
+/* =========================================
+   UPLOAD PAGE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .upload-section {
+        width: 94%;
+
+        margin: 40px auto;
+    }
+
+    .upload-card {
+        padding: 30px 20px;
+    }
+
+    .upload-card h2 {
+        font-size: 28px;
+    }
+
+    .upload-card > p {
+        font-size: 15px;
+    }
+
+    #jobDescription {
+        min-height: 160px;
+    }
+
+    .upload-card .btn-primary {
+        width: 100%;
+    }
+}
