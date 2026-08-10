@@ -1,9 +1,12 @@
 package com.sam.screenify_backend.controller;
 
 import com.sam.screenify_backend.service.GeminiService;
+import com.sam.screenify_backend.service.NlpService;
+
 import org.apache.pdfbox.Loader;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.text.PDFTextStripper;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
@@ -14,6 +17,9 @@ public class ResumeController {
 
     @Autowired
     private GeminiService geminiService;
+
+    @Autowired
+    private NlpService nlpService;
 
     @PostMapping("/upload")
     public String uploadResume(
@@ -50,6 +56,20 @@ public class ResumeController {
             System.out.println(
                     "===================================="
             );
+            System.out.println("🔥 NLP CALL STARTED");
+            // NLP: Predict resume category
+            String category =
+                    nlpService.predictCategory(resumeText);
+
+            System.out.println(
+                    "========== NLP CATEGORY =========="
+            );
+
+            System.out.println(category);
+
+            System.out.println(
+                    "=================================="
+            );
 
             // Send resume + job description to Gemini
             String analysis =
@@ -58,7 +78,10 @@ public class ResumeController {
                             jobDescription
                     );
 
-            return analysis;
+            // Add NLP category to Gemini analysis
+            return "Resume Category: " + category
+                    + "\n\n"
+                    + analysis;
 
         } catch (Exception e) {
 
