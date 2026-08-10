@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", function () {
         try {
 
             const response = await fetch(
-                "http://localhost:8080/upload",
+                "https://screenifyai-b7i5.onrender.com/upload",
                 {
                     method: "POST",
                     body: formData
