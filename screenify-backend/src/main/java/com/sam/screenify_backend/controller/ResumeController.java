@@ -28,11 +28,17 @@ public class ResumeController {
 
         try {
 
-            // Load uploaded PDF
+            // ==========================================
+            // 1. LOAD UPLOADED PDF
+            // ==========================================
+
             PDDocument document =
                     Loader.loadPDF(file.getBytes());
 
-            // Extract resume text
+            // ==========================================
+            // 2. EXTRACT RESUME TEXT
+            // ==========================================
+
             PDFTextStripper stripper =
                     new PDFTextStripper();
 
@@ -56,34 +62,78 @@ public class ResumeController {
             System.out.println(
                     "===================================="
             );
+
+            // ==========================================
+            // 3. NLP RESUME CATEGORY
+            // ==========================================
+
             System.out.println("🔥 NLP CALL STARTED");
-            // NLP: Predict resume category
-            String category =
-                    nlpService.predictCategory(resumeText);
+
+            String category;
+
+            try {
+
+                // Call NLP service
+                category =
+                        nlpService.predictCategory(resumeText);
+
+                System.out.println(
+                        "========== NLP CATEGORY =========="
+                );
+
+                System.out.println(category);
+
+                System.out.println(
+                        "=================================="
+                );
+
+            } catch (Exception e) {
+
+                // NLP service failed
+                System.out.println(
+                        "⚠️ NLP SERVICE UNAVAILABLE"
+                );
+
+                System.out.println(
+                        "NLP Error: " + e.getMessage()
+                );
+
+                // Fallback category
+                category =
+                        "Temporarily Unavailable";
+            }
+
+            // ==========================================
+            // 4. GEMINI AI ANALYSIS
+            // ==========================================
 
             System.out.println(
-                    "========== NLP CATEGORY =========="
+                    "🤖 GEMINI ANALYSIS STARTED"
             );
 
-            System.out.println(category);
-
-            System.out.println(
-                    "=================================="
-            );
-
-            // Send resume + job description to Gemini
             String analysis =
                     geminiService.analyzeResume(
                             resumeText,
                             jobDescription
                     );
 
-            // Add NLP category to Gemini analysis
+            System.out.println(
+                    "🤖 GEMINI ANALYSIS COMPLETED"
+            );
+
+            // ==========================================
+            // 5. RETURN FINAL RESULT
+            // ==========================================
+
             return "Resume Category: " + category
                     + "\n\n"
                     + analysis;
 
         } catch (Exception e) {
+
+            // ==========================================
+            // MAIN ERROR HANDLING
+            // ==========================================
 
             e.printStackTrace();
 
